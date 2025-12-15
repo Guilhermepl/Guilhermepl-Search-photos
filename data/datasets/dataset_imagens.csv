@@ -1,0 +1,76 @@
+id_imagem,arquivo,descricao_curta,categoria
+1,0001.png,montanha com flores vermelhas,natureza
+2,0002.png,castelo,natureza
+3,0003.png,montanha e rio,natureza
+4,0004.png,aurora boreal,natureza
+5,0005.png,rua com neve e céu,natureza
+6,0006.png,caminho com folhas,natureza
+7,0007.png,parede egipcia,natureza
+8,0008.png,cidade e ponte,natureza
+9,0009.png,cidade iluminada,natureza
+10,0010.png,pedras a beira mar,natureza
+11,0011.png,pessoa em caminho coberto de neve,natureza
+12,0012.png,casa no lago,natureza
+13,0013.png,cachoeira,natureza
+14,0014.png,folhas na agua,natureza
+15,0015.png,campo com grama e lago,natureza
+16,0016.png,mulher com flores e foto,pessoa
+17,0017.png,flores em jornal,pessoa
+18,0018.png,mulher negra cabelo curto,pessoa
+19,0019.png,cabelos ao vento,pessoa
+20,0020.png,foto colorida com tecido cobrindo o rosto,pessoa
+21,0021.png,Mulher com blusa cinza e maquiagem marcada,pessoa
+22,0022.png,mulher com blusa azul e dois coques,pessoa
+23,0023.png,mulher de cabelo longo com flores,pessoa
+24,0024.png,mulher negra com vestido branco,pessoa
+25,0025.png,mulher negra blusa amarela,pessoa
+26,0026.png,mulher negra com sorriso aberto e luz azul,pessoa
+27,0027.png,mulher em traje indiano,pessoa
+28,0028.png,cabelo branco com luzes,pessoa
+29,0029.png,preto e branco com tecido sobre a cabeça,pessoa
+30,0030.png,cabelo colorido com luzes,pessoa
+31,0031.png,tigre deitado,animais
+32,0032.png,gato pintado,animais
+33,0033.png,macacos,animais
+34,0034.png,pavão animal com grandes asas,animais
+35,0035.png,papagaio animal,animais
+36,0036.png,cavalo branco,animais
+37,0037.png,cachorro de olhos fechados,animais
+38,0038.png,cachorro feliz,animais
+39,0039.png,zebra,animais
+40,0040.png,girafa,animais
+41,0041.png,veado animal,animais
+42,0042.png,gato preto,animais
+43,0043.png,boi na praia,animais
+44,0044.png,urso,animais
+45,0045.png,coruja bico pequeno laranja,animais
+46,0046.png,frango em vasilha com garfo,comida
+47,0047.png,bolo com chocolate e cereja,comida
+48,0048.png,pizza,comida
+49,0049.png,waffle,comida
+50,0050.png,batata frita e molho vermelho,comida
+51,0051.png,bebida de melancia,comida
+52,0052.png,salgadinho frito,comida
+53,0053.png,fruta maça,comida
+54,0054.png,croissant,comida
+55,0055.png,frutas morangos,comida
+56,0056.png,macarons coloridos,comida
+57,0057.png,biscoito,comida
+58,0058.png,mel na garrafa,comida
+59,0059.png,cenoura batata pimentão,comida
+60,0060.png,salada de frutas,comida
+61,0061.png,senhor dos anéis,movies
+62,0062.png,senhor dos anéis casa hobbit,movies
+63,0063.png,boneco chuck,movies
+64,0064.png,homem aranha,movies
+65,0065.png,martelo thor,movies
+66,0066.png,estrela da morte,movies
+67,0067.png,darth vader,movies
+68,0068.png,plataforma hogwarts,movies
+69,0069.png,peão,movies
+70,0070.png,carro,movies
+71,0071.png,cidade de cabeça pra baixo,movies
+72,0072.png,dinossauro,movies
+73,0073.png,matrix,movies
+74,0074.png,O iluminado filme,movies
+75,0075.png,casa branca com bandeiras,movies
